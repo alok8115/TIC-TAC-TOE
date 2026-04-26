@@ -2,10 +2,6 @@
 
 Welcome to the Tic Tac Toe, where classic gameplay meets digital fun! This website allows you to enjoy the timeless Tic Tac Toe experience online.
 
-## Visit Tic Tac Toe
-
-<a href="https://harshvardhan32.github.io/TIC_TAC_TOE/" target='_blank'>Tic Tac Toe</a>
-
 ## Features
 
 - **Responsive Design:** Enjoy the game seamlessly on any device, from desktops to smartphones.
